@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RoutineX – Progress</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>📊 Progress</h1>
+        <p>Track your growth every day</p>
+    </header>
+
+    <!-- Overall Stats -->
+    <div class="section-title">🎯 Today's Overview</div>
+
+    <div class="container">
+
+        <div class="card streak">
+            <h2>🔥 Streak</h2>
+            <div class="number" id="totalStreak">0</div>
+            <p>Days in a row</p>
+        </div>
+
+        <div class="card water">
+            <h2>✅ Habits Done</h2>
+            <div class="number" id="habitsDone">0</div>
+            <p>Out of <span id="habitsTotal">0</span> today</p>
+        </div>
+
+        <div class="card gym">
+            <h2>💧 Water</h2>
+            <div class="number" id="waterCount">0</div>
+            <p>Glasses today</p>
+        </div>
+
+        <div class="card protein">
+            <h2>🏆 Best Streak</h2>
+            <div class="number" id="bestStreak">0</div>
+            <p>Personal best</p>
+        </div>
+
+    </div>
+
+    <!-- Completion Ring -->
+    <div class="section-title">📈 Daily Completion</div>
+
+    <div class="progress-ring-card">
+        <div class="ring-wrap">
+            <svg viewBox="0 0 120 120" class="ring-svg">
+                <circle cx="60" cy="60" r="50"
+                    fill="none"
+                    stroke="#E2E8F0"
+                    stroke-width="12"/>
+                <circle cx="60" cy="60" r="50"
+                    fill="none"
+                    stroke="#F97316"
+                    stroke-width="12"
+                    stroke-linecap="round"
+                    stroke-dasharray="314"
+                    stroke-dashoffset="314"
+                    id="ringProgress"
+                    transform="rotate(-90 60 60)"/>
+            </svg>
+            <div class="ring-label">
+                <span id="ringPct">0%</span>
+                <small>Complete</small>
+            </div>
+        </div>
+        <p id="ringMessage">Keep going! You can do it 💪</p>
+    </div>
+
+    <!-- Weekly Report -->
+    <div class="section-title">📅 Weekly Habit Summary</div>
+
+    <div id="weeklyReport" class="weekly-report">
+        <!-- Rendered by JS -->
+    </div>
+
+    <!-- Missed Reminders -->
+    <div class="section-title">⚠️ Missed Today</div>
+
+    <div id="missedList" class="reminders-list">
+        <div class="empty-state">Nothing missed today! 🎉</div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="../index.html">🏠</a>
+        <a href="reminders.html">⏰</a>
+        <a href="habits.html">🍎</a>
+        <a href="progress.html" class="active">📊</a>
+        <a href="settings.html">⚙️</a>
+    </nav>
+
+    <script src="../js/app.js"></script>
+    <script src="../js/water.js"></script>
+    <script src="../js/streaks.js"></script>
+    <script src="../js/progress.js"></script>
+
+</body>
+</html>

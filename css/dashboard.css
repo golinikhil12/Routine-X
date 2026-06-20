@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700;800;900&display=swap');
+
+/* DASHBOARD PROGRESS CARD */
+
+.dash-progress-card {
+    margin: 0 20px 20px;
+    padding: 22px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .08);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.dash-progress-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #1E293B;
+}
+
+.dash-progress-row > span:first-child {
+    width: 80px;
+    flex-shrink: 0;
+}
+
+.dash-progress-row > span:last-child {
+    width: 38px;
+    text-align: right;
+    color: #F97316;
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+.dash-bar-wrap {
+    flex: 1;
+    height: 12px;
+    background: #E2E8F0;
+    border-radius: 99px;
+    overflow: hidden;
+}
+
+.dash-bar-fill {
+    height: 100%;
+    border-radius: 99px;
+    transition: width .5s ease;
+    width: 0%;
+}
+
+.water-bar {
+    background: linear-gradient(90deg, #06B6D4, #0891B2);
+}
+
+.habit-bar {
+    background: linear-gradient(90deg, #F97316, #FB923C);
+}
+
+.gym-bar {
+    background: linear-gradient(90deg, #8B5CF6, #7C3AED);
+}
+
+/* QUICK ACTIONS */
+
+.quick-actions {
+    margin: 0 20px 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.quick-action-btn {
+    background: white;
+    border-radius: 18px;
+    padding: 16px 8px;
+    text-align: center;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .07);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    transition: transform .2s ease;
+    border: 1px solid rgba(255, 255, 255, .5);
+}
+
+.quick-action-btn:hover {
+    transform: translateY(-4px);
+}
+
+.quick-action-btn span {
+    font-size: 26px;
+}
+
+.quick-action-btn p {
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748B;
+    margin: 0;
+}
+
+/* DASHBOARD REMINDER ITEM */
+
+.dash-reminder-item {
+    background: white;
+    border-radius: 16px;
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .06);
+    border-left: 5px solid #F97316;
+}
+
+.dash-reminder-item h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1E293B;
+    margin-bottom: 3px;
+}
+
+.dash-reminder-item p {
+    font-size: 12px;
+    color: #94A3B8;
+    font-weight: 600;
+}
+
+.dash-reminder-time {
+    font-size: 16px;
+    font-weight: 900;
+    color: #F97316;
+    flex-shrink: 0;
+}
+
+/* DASHBOARD HABIT ITEM */
+
+.dash-habit-item {
+    background: white;
+    border-radius: 16px;
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .06);
+    border-left: 5px solid #22C55E;
+}
+
+.dash-habit-item h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1E293B;
+    margin-bottom: 3px;
+}
+
+.dash-habit-item p {
+    font-size: 12px;
+    color: #94A3B8;
+    font-weight: 600;
+}
+
+.dash-habit-check {
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .quick-actions {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+    }
+
+    .quick-action-btn span {
+        font-size: 22px;
+    }
+
+    .quick-action-btn p {
+        font-size: 10px;
+    }
+}

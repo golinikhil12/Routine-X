@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#F97316">
+    <title>RoutineX</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<script src="js/notifications.js"></script>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>RoutineX</h1>
+        <p>Build Better Habits Every Day 🚀</p>
+    </header>
+
+    <!-- Welcome Card -->
+    <div class="welcome-card">
+        <h2 id="homeGreeting">Hello Nikhil 👋</h2>
+        <p id="homeDate">Loading...</p>
+    </div>
+
+    <!-- Daily Motivation -->
+    <div class="quote-card">
+        <h3>💡 Daily Motivation</h3>
+        <p id="dailyQuote">Loading...</p>
+    </div>
+
+    <!-- Quick Stats Dashboard -->
+    <div class="section-title">⚡ Today's Stats</div>
+
+    <div class="container">
+
+        <div class="card water">
+            <h2>💧 Water</h2>
+            <div class="water-circle" id="homeWaterCircle">0%</div>
+            <p id="homeWaterText">0 / 10 glasses</p>
+        </div>
+
+        <div class="card streak">
+            <h2>🔥 Streak</h2>
+            <div class="number" id="homeStreak">0</div>
+            <p>Days in a row</p>
+        </div>
+
+        <div class="card gym">
+            <h2>💪 Gym</h2>
+            <div class="number" id="homeGym">0</div>
+            <p>Sessions this week</p>
+        </div>
+
+        <div class="card protein progress-card">
+            <h2>🍎 Habits</h2>
+            <div class="progress-circle" id="homeHabitCircle">0%</div>
+            <p id="homeHabitText">0 / 0 done</p>
+        </div>
+
+    </div>
+
+    <!-- Today's Habits Preview -->
+    <div class="section-title">📋 Today's Habits</div>
+
+    <div id="homeHabitsList" class="reminders-list">
+        <div class="empty-state">No habits yet. <a href="pages/habits.html" style="color:#F97316;">Add one!</a> 🎯</div>
+    </div>
+
+    <!-- Today's Reminders Preview -->
+    <div class="section-title">⏰ Upcoming Reminders</div>
+
+    <div id="homeRemindersList" class="reminders-list">
+        <div class="empty-state">No reminders set. <a href="pages/reminders.html" style="color:#F97316;">Add one!</a> ⏰</div>
+    </div>
+
+    <!-- AI Motivation Banner -->
+    <div class="ai-banner">
+        <div class="ai-banner-icon">🤖</div>
+        <div class="ai-banner-text">
+            <h3>AI Insight</h3>
+            <p id="aiBannerMsg">Loading your personalized insight...</p>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="section-title">⚡ Quick Actions</div>
+
+    <div class="quick-actions-home">
+
+        <a href="pages/water.html" class="qab water-qab">
+            <span>💧</span>
+            <p>Water</p>
+        </a>
+
+        <a href="pages/gym.html" class="qab gym-qab">
+            <span>💪</span>
+            <p>Gym</p>
+        </a>
+
+        <a href="pages/habits.html" class="qab habit-qab">
+            <span>🍎</span>
+            <p>Habits</p>
+        </a>
+
+        <a href="pages/reminders.html" class="qab remind-qab">
+            <span>⏰</span>
+            <p>Remind</p>
+        </a>
+
+        <a href="pages/progress.html" class="qab progress-qab">
+            <span>📊</span>
+            <p>Progress</p>
+        </a>
+
+    </div>
+
+    <!-- Floating Add Button -->
+    <a href="pages/reminders.html" class="fab">+</a>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="active">🏠</a>
+        <a href="pages/reminders.html">⏰</a>
+        <a href="pages/habits.html">🍎</a>
+        <a href="pages/progress.html">📊</a>
+        <a href="pages/settings.html">⚙️</a>
+    </nav>
+
+    <!-- JS -->
+    <script src="js/app.js"></script>
+    <script src="js/water.js"></script>
+    <script src="js/streaks.js"></script>
+    <script src="js/ai.js"></script>
+    <script src="js/home.js"></script>
+
+</body>
+</html>

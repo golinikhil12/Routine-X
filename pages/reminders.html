@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RoutineX – Reminders</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>⏰ Reminders</h1>
+        <p>Never miss a habit again</p>
+    </header>
+
+    <!-- Add Reminder Form -->
+    <div class="form-card">
+
+        <h2>➕ Add Reminder</h2>
+
+        <div class="form-group">
+            <label>Reminder Type</label>
+            <select id="reminderType">
+                <option value="">-- Select Type --</option>
+                <option value="water">💧 Water Intake</option>
+                <option value="gym">💪 Gym</option>
+                <option value="protein">🥤 Protein</option>
+                <option value="study">📚 Study</option>
+                <option value="medicine">💊 Medicine</option>
+                <option value="sleep">😴 Sleep</option>
+                <option value="custom">🍎 Custom Habit</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Reminder Name</label>
+            <input type="text" id="reminderName" placeholder="e.g. Morning Water, Gym Time...">
+        </div>
+
+        <div class="form-group">
+            <label>Time</label>
+            <input type="time" id="reminderTime">
+        </div>
+
+        <div class="form-group">
+            <label>Repeat</label>
+            <select id="reminderRepeat">
+                <option value="daily">Daily</option>
+                <option value="weekdays">Weekdays Only</option>
+                <option value="weekends">Weekends Only</option>
+                <option value="once">Once</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Note (optional)</label>
+            <input type="text" id="reminderNote" placeholder="Add a short note...">
+        </div>
+
+        <button onclick="addReminder()">✅ Add Reminder</button>
+
+    </div>
+
+    <!-- Reminders List -->
+    <div class="section-title">📋 Your Reminders</div>
+
+    <div id="remindersList" class="reminders-list">
+        <div class="empty-state">No reminders yet. Add one above! 🎯</div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="../index.html">🏠</a>
+        <a href="reminders.html" class="active">⏰</a>
+        <a href="habits.html">🍎</a>
+        <a href="progress.html">📊</a>
+        <a href="settings.html">⚙️</a>
+    </nav>
+
+    <script src="../js/reminders.js"></script>
+
+</body>
+</html>

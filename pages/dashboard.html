@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RoutineX – Dashboard</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>📊 Dashboard</h1>
+        <p>Your complete overview</p>
+    </header>
+
+    <!-- Date & Greeting -->
+    <div class="welcome-card">
+        <h2 id="dashGreeting">Good Morning! 👋</h2>
+        <p id="dashDate">Today is loading...</p>
+    </div>
+
+    <!-- Quick Stats -->
+    <div class="section-title">⚡ Quick Stats</div>
+
+    <div class="container">
+
+        <div class="card streak">
+            <h2>🔥 Streak</h2>
+            <div class="number" id="dashStreak">0</div>
+            <p>Days in a row</p>
+        </div>
+
+        <div class="card water">
+            <h2>💧 Water</h2>
+            <div class="number" id="dashWater">0</div>
+            <p>Glasses today</p>
+        </div>
+
+        <div class="card gym">
+            <h2>💪 Gym</h2>
+            <div class="number" id="dashGym">0</div>
+            <p>Sessions this week</p>
+        </div>
+
+        <div class="card protein">
+            <h2>✅ Habits</h2>
+            <div class="number" id="dashHabits">0</div>
+            <p>Completed today</p>
+        </div>
+
+    </div>
+
+    <!-- Overall Progress -->
+    <div class="section-title">📈 Today's Progress</div>
+
+    <div class="dash-progress-card">
+
+        <div class="dash-progress-row">
+            <span>💧 Water</span>
+            <div class="dash-bar-wrap">
+                <div class="dash-bar-fill water-bar" id="waterBar"></div>
+            </div>
+            <span id="waterBarPct">0%</span>
+        </div>
+
+        <div class="dash-progress-row">
+            <span>🍎 Habits</span>
+            <div class="dash-bar-wrap">
+                <div class="dash-bar-fill habit-bar" id="habitBar"></div>
+            </div>
+            <span id="habitBarPct">0%</span>
+        </div>
+
+        <div class="dash-progress-row">
+            <span>💪 Gym</span>
+            <div class="dash-bar-wrap">
+                <div class="dash-bar-fill gym-bar" id="gymBar"></div>
+            </div>
+            <span id="gymBarPct">0%</span>
+        </div>
+
+    </div>
+
+    <!-- Today's Reminders -->
+    <div class="section-title">⏰ Today's Reminders</div>
+
+    <div id="dashReminders" class="reminders-list">
+        <div class="empty-state">No reminders set yet ⏰</div>
+    </div>
+
+    <!-- Active Habits -->
+    <div class="section-title">🍎 Active Habits</div>
+
+    <div id="dashHabitsList" class="reminders-list">
+        <div class="empty-state">No habits yet. Add some! 🎯</div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="section-title">⚡ Quick Actions</div>
+
+    <div class="quick-actions">
+
+        <a href="reminders.html" class="quick-action-btn">
+            <span>⏰</span>
+            <p>Add Reminder</p>
+        </a>
+
+        <a href="habits.html" class="quick-action-btn">
+            <span>🍎</span>
+            <p>Add Habit</p>
+        </a>
+
+        <a href="water.html" class="quick-action-btn">
+            <span>💧</span>
+            <p>Log Water</p>
+        </a>
+
+        <a href="gym.html" class="quick-action-btn">
+            <span>💪</span>
+            <p>Log Gym</p>
+        </a>
+
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="../index.html">🏠</a>
+        <a href="reminders.html">⏰</a>
+        <a href="habits.html">🍎</a>
+        <a href="progress.html">📊</a>
+        <a href="settings.html">⚙️</a>
+    </nav>
+
+    <script src="../js/app.js"></script>
+    <script src="../js/water.js"></script>
+    <script src="../js/streaks.js"></script>
+    <script src="../js/dashboard.js"></script>
+
+</body>
+</html>

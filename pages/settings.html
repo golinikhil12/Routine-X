@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RoutineX – Settings</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>⚙️ Settings</h1>
+        <p>Customize your RoutineX</p>
+    </header>
+
+    <!-- Profile Section -->
+    <div class="form-card">
+
+        <h2>👤 Profile</h2>
+
+        <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" id="userName" placeholder="e.g. Nikhil">
+        </div>
+
+        <div class="form-group">
+            <label>Age</label>
+            <input type="number" id="userAge" placeholder="e.g. 21" min="1" max="120">
+        </div>
+
+        <div class="form-group">
+            <label>Gender</label>
+            <select id="userGender">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+
+        <button onclick="saveProfile()">💾 Save Profile</button>
+
+    </div>
+
+    <!-- Notifications -->
+    <div class="form-card">
+
+        <h2>🔔 Notifications</h2>
+
+        <div class="toggle-row">
+            <div>
+                <p class="toggle-label">Daily Reminders</p>
+                <p class="toggle-sub">Get notified for your habits</p>
+            </div>
+            <label class="toggle-switch">
+                <input type="checkbox" id="notifReminders" checked>
+                <span class="toggle-slider"></span>
+            </label>
+        </div>
+
+        <div class="toggle-row">
+            <div>
+                <p class="toggle-label">Motivational Quotes</p>
+                <p class="toggle-sub">Daily morning motivation</p>
+            </div>
+            <label class="toggle-switch">
+                <input type="checkbox" id="notifQuotes" checked>
+                <span class="toggle-slider"></span>
+            </label>
+        </div>
+
+        <div class="toggle-row">
+            <div>
+                <p class="toggle-label">Streak Alerts</p>
+                <p class="toggle-sub">Don't break your streak!</p>
+            </div>
+            <label class="toggle-switch">
+                <input type="checkbox" id="notifStreaks" checked>
+                <span class="toggle-slider"></span>
+            </label>
+        </div>
+
+        <div class="toggle-row">
+            <div>
+                <p class="toggle-label">Water Reminders</p>
+                <p class="toggle-sub">Hourly hydration reminders</p>
+            </div>
+            <label class="toggle-switch">
+                <input type="checkbox" id="notifWater">
+                <span class="toggle-slider"></span>
+            </label>
+        </div>
+
+        <button onclick="saveNotifSettings()" style="margin-top:16px;">
+            💾 Save Notifications
+        </button>
+
+    </div>
+
+    <!-- App Preferences -->
+    <div class="form-card">
+
+        <h2>🎨 Preferences</h2>
+
+        <div class="form-group">
+            <label>Daily Water Goal (glasses)</label>
+            <input type="number" id="prefWaterGoal" placeholder="Default: 10" min="1" max="30">
+        </div>
+
+        <div class="form-group">
+            <label>Wake Up Time</label>
+            <input type="time" id="prefWakeUp">
+        </div>
+
+        <div class="form-group">
+            <label>Sleep Time</label>
+            <input type="time" id="prefSleep">
+        </div>
+
+        <button onclick="savePreferences()">💾 Save Preferences</button>
+
+    </div>
+
+    <!-- Data Management -->
+    <div class="form-card">
+
+        <h2>🗃️ Data</h2>
+
+        <div class="data-btn-group">
+
+            <button onclick="exportData()" class="btn-export">
+                📤 Export My Data
+            </button>
+
+            <button onclick="clearAllData()" class="btn-danger">
+                🗑️ Clear All Data
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- App Info -->
+    <div class="app-info-card">
+        <p>🚀 <strong>RoutineX</strong> v1.0.0</p>
+        <p>Build Better Habits Every Day</p>
+        <p style="margin-top:8px;color:#94A3B8;font-size:13px;">Made with ❤️ by Nikhil</p>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="../index.html">🏠</a>
+        <a href="reminders.html">⏰</a>
+        <a href="habits.html">🍎</a>
+        <a href="progress.html">📊</a>
+        <a href="settings.html" class="active">⚙️</a>
+    </nav>
+
+    <script src="../js/app.js"></script>
+    <script src="../js/settings.js"></script>
+
+</body>
+</html>

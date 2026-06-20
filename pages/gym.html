@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RoutineX – Gym</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>💪 Gym Tracker</h1>
+        <p>Stay consistent, stay strong</p>
+    </header>
+
+    <!-- Today's Stats -->
+    <div class="container">
+
+        <div class="card gym">
+            <h2>🏋️ Sessions</h2>
+            <div class="number" id="gymSessions">0</div>
+            <p>This week</p>
+        </div>
+
+        <div class="card streak">
+            <h2>🔥 Gym Streak</h2>
+            <div class="number" id="gymStreak">0</div>
+            <p>Days in a row</p>
+        </div>
+
+    </div>
+
+    <!-- Log Workout -->
+    <div class="form-card">
+
+        <h2>🏋️ Log Today's Workout</h2>
+
+        <div class="form-group">
+            <label>Workout Type</label>
+            <select id="workoutType">
+                <option value="chest">🏋️ Chest Day</option>
+                <option value="back">💪 Back Day</option>
+                <option value="legs">🦵 Leg Day</option>
+                <option value="shoulders">🏔️ Shoulders</option>
+                <option value="arms">💪 Arms</option>
+                <option value="cardio">🏃 Cardio</option>
+                <option value="fullbody">🔥 Full Body</option>
+                <option value="rest">😴 Rest Day</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Duration (minutes)</label>
+            <input type="number" id="workoutDuration" placeholder="e.g. 45" min="1" max="300">
+        </div>
+
+        <div class="form-group">
+            <label>Calories Burned (optional)</label>
+            <input type="number" id="workoutCalories" placeholder="e.g. 300" min="0">
+        </div>
+
+        <div class="form-group">
+            <label>Notes (optional)</label>
+            <input type="text" id="workoutNotes" placeholder="e.g. PR on bench press!">
+        </div>
+
+        <button onclick="logWorkout()">✅ Log Workout</button>
+
+    </div>
+
+    <!-- Weekly Plan -->
+    <div class="section-title">📅 Weekly Plan</div>
+
+    <div class="gym-week">
+
+        <div class="gym-day" id="day-0">
+            <span class="day-tag">Sun</span>
+            <span class="day-type">Rest</span>
+        </div>
+
+        <div class="gym-day" id="day-1">
+            <span class="day-tag">Mon</span>
+            <span class="day-type">Chest</span>
+        </div>
+
+        <div class="gym-day" id="day-2">
+            <span class="day-tag">Tue</span>
+            <span class="day-type">Back</span>
+        </div>
+
+        <div class="gym-day" id="day-3">
+            <span class="day-tag">Wed</span>
+            <span class="day-type">Legs</span>
+        </div>
+
+        <div class="gym-day" id="day-4">
+            <span class="day-tag">Thu</span>
+            <span class="day-type">Shoulders</span>
+        </div>
+
+        <div class="gym-day" id="day-5">
+            <span class="day-tag">Fri</span>
+            <span class="day-type">Arms</span>
+        </div>
+
+        <div class="gym-day" id="day-6">
+            <span class="day-tag">Sat</span>
+            <span class="day-type">Cardio</span>
+        </div>
+
+    </div>
+
+    <!-- Workout History -->
+    <div class="section-title">📋 Workout History</div>
+
+    <div id="gymHistory" class="reminders-list">
+        <div class="empty-state">No workouts logged yet. Let's go! 💪</div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="../index.html">🏠</a>
+        <a href="reminders.html">⏰</a>
+        <a href="habits.html">🍎</a>
+        <a href="progress.html">📊</a>
+        <a href="settings.html">⚙️</a>
+    </nav>
+
+    <script src="../js/app.js"></script>
+    <script src="../js/gym.js"></script>
+
+</body>
+</html>
